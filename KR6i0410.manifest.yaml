@@ -1,0 +1,76 @@
+canonical_identifier: bkk:krp/KR6i0410/v1
+canonical_location: https://kanripo.org/bkk/KR6i0410/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 緣生初勝分法本經
+  identifiers:
+    alt_id:
+    - T16n0716
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0716.xml
+    old_id: T16n0716
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0410_000.yaml, hash: 'sha256:e49c6ef25f3af7d3fb8459e84df8aff8e1a745915b335f8f0e126b81242c91f0'}
+  - {seq: 1, filename: KR6i0410_001.yaml, hash: 'sha256:4e5e479bb2dd9df338449f3849a83cbc467cbc9a08e28c465dbd104d6e8fdf31'}
+  - {seq: 2, filename: KR6i0410_002.yaml, hash: 'sha256:b0e5ad029c36fa61686d495a68ee9f57b31748df800d37638332c7c213aad3c1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0410_001.markers.yaml, hash: 'sha256:85095fc208ecc177c0f297dfbc631869af8c3eeb4eddabd492090a16723626f4'}
+  - {seq: 2, role: markers, filename: assets/KR6i0410_002.markers.yaml, hash: 'sha256:42544370aee460338bfca1ac1702d565d028a1db340ed78f4e9ca72805a7dcce'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0410_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4463
+  label: 緣生初勝分法本經卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0410_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 4757
+  label: 緣生初勝分法本經卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0410_T_002-mulu-1
+    span:
+    - body
+    - 4416
+    - 4416
+  label: 緣生經并論序
+  type: mulu
+  level: 1
+hash: sha256:1df5844775ed5bf629708323b15dcadeff23492516c51f20abc04295050fadb9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

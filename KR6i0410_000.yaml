@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0410/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 緣生初勝分法本經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T16/T16n0716.xml
+    old_id: T16n0716
+hash: sha256:e49c6ef25f3af7d3fb8459e84df8aff8e1a745915b335f8f0e126b81242c91f0
